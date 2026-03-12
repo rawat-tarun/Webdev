@@ -1,0 +1,32 @@
+/*universalselector*/
+*{
+    margin: 10;
+    padding: 10;
+}
+/* element tag */
+p{
+    color: red;
+}
+/*class selector*/
+.box{
+    background : yellow;
+}
+/*id selector*/
+#highlight {
+    color: blue;
+}
+/* group selector */
+h1,h2{
+    font-style: italic;
+}
+/*descendant selector*/
+.container p {color: yellow;
+}
+/*CHILD SELECTOR */
+.container> P{
+    BORDER :1PX SOLID BLACK;
+}
+/*ATTRIBUTE SELECTOR */
+input[type="text"]{
+    border: 2px solid red;
+}  
