@@ -1,0 +1,22 @@
+
+*{
+    margin: 0;
+    padding: 0;
+
+}
+.main{
+    background-color: white;
+    box-sizing: border-box;
+    border: 2px solid black;
+    width: 80VW;
+    margin-left: 10vw;
+    margin-right: 10VW;
+    margin-top: 20PX;
+    margin-bottom: 20PX;
+    border-radius: 23px;
+
+}
+.img{
+    width: 4px;
+    height:4px;
+}
